@@ -22,7 +22,7 @@ const LandingSection = () => {
   const { onOpen } = useAlertContext();
 
   const formik = useFormik({
-    initialValues: {firstName: "John Doe", email: "jdoe@gmail.com", type: "", comment: ""},
+    initialValues: {firstName: "", email: "", type: "", comment: ""},
     onSubmit: (values) => {
       submit("mailto:nntheprince866@gmail.com", values)
     },
