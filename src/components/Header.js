@@ -68,7 +68,7 @@ const Header = () => {
             <HStack spacing={8}>
               {
                 socials.map((social) => 
-                  <a href={social.url} key={social.url}>
+                  <a href={social.url} key={social.url} target="_blank" rel="noopener noreferrer">
                   <FontAwesomeIcon icon={social.icon} size="2x"> </FontAwesomeIcon>
                   </a>
                 )
