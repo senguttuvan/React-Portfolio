@@ -3,11 +3,8 @@ import { Avatar, Heading, VStack } from "@chakra-ui/react";
 import FullScreenSection from "./FullScreenSection";
 
 const greeting = "Hello, I am Pete!";
-const bio1 = "A frontend developer";
-const bio2 = "specialised in React";
+const bio = "A frontend developer specialised in React";
 
-// Implement the UI for the LandingSection component according to the instructions.
-// Use a combination of Avatar, Heading and VStack components.
 const LandingSection = () => (
   <FullScreenSection
     justifyContent="center"
@@ -15,15 +12,13 @@ const LandingSection = () => (
     isDarkBackground
     backgroundColor="#2A4365"
   >
-    <VStack spacing="10">
-      <Avatar src="https://i.pravatar.cc/150?img=7" size="7"></Avatar>
-      <Heading as="h4" size="md">{greeting}</Heading>
-      <VStack spacing="6">
-        <Heading>{bio1}</Heading>
-        <Heading>{bio2}</Heading>
+    <VStack spacing={8}>
+      <Avatar src="https://i.pravatar.cc/150?img=7" size="2xl" />
+      <VStack spacing={4}>
+        <Heading as="h4" size="md">{greeting}</Heading>
+        <Heading as="h1" size="2xl">{bio}</Heading>
       </VStack>
     </VStack>
-
   </FullScreenSection>
 );
 
