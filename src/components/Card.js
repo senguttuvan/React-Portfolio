@@ -14,18 +14,16 @@ const Card = ({ title, description, imageSrc }) => {
     borderRadius='xl'
     cursor='pointer'
     >
-      <Image src={imageSrc} borderRadius='xl' />
+      <Image src={imageSrc} borderTopRadius='xl' width='100%' />
       <VStack spacing={5} p={5} alignItems="flex-start">
 
-        <HStack justifyContent='space-between' alignItems='center'>
-          <Heading as='h3' size='md'>{title}</Heading>
-        </HStack>
+        <Heading as='h3' size='md'>{title}</Heading>
 
         <Text fontSize='lg' color='slategray'>{description}</Text>
 
         <HStack>
-        <p>See more</p>
-        <FontAwesomeIcon icon={faArrowRight} size="1x" />
+          <Text fontWeight='bold'>See more</Text>
+          <FontAwesomeIcon icon={faArrowRight} size="1x" />
         </HStack>
       
       </VStack>
